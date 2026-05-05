@@ -4,7 +4,7 @@ A simple shell script that finds and removes duplicate images of any format from
 
 ## How it works
 
-Uses MD5 hashing to detect true duplicates — catches renamed copies, not just files with the same name. The first found copy of each image is kept, the rest are deleted.
+Uses MD5 hashing to detect true duplicates - catches renamed copies, not just files with the same name. The first found copy of each image is kept, the rest are deleted.
 
 ## Supported formats
 
